@@ -1,0 +1,77 @@
+{
+  "best_model": "random_forest",
+  "n_train": 18819,
+  "n_test": 4705,
+  "test_banked_rate": 0.1407,
+  "test_roc_auc": 0.8671,
+  "test_pr_auc": 0.5803,
+  "f1_threshold": 0.28,
+  "test_f1": 0.5565,
+  "test_precision": 0.5168,
+  "test_recall": 0.6027,
+  "per_country": {
+    "Kenya": {
+      "n": 1213,
+      "banked_rate": 0.251,
+      "roc_auc": 0.833,
+      "mean_predicted": 0.251
+    },
+    "Rwanda": {
+      "n": 1748,
+      "banked_rate": 0.115,
+      "roc_auc": 0.821,
+      "mean_predicted": 0.117
+    },
+    "Tanzania": {
+      "n": 1324,
+      "banked_rate": 0.091,
+      "roc_auc": 0.916,
+      "mean_predicted": 0.096
+    },
+    "Uganda": {
+      "n": 420,
+      "banked_rate": 0.086,
+      "roc_auc": 0.838,
+      "mean_predicted": 0.097
+    }
+  },
+  "worst_country_roc_auc": 0.821,
+  "permutation_importance": {
+    "education_level": 0.0842,
+    "cellphone_access": 0.0475,
+    "country": 0.0356,
+    "job_type": 0.035,
+    "location_type": 0.0213,
+    "age_of_respondent": 0.014,
+    "gender_of_respondent": 0.0079,
+    "household_size": 0.0034,
+    "relationship_with_head": 0.0021,
+    "marital_status": 0.0013
+  },
+  "leaderboard": [
+    {
+      "model": "random_forest",
+      "cv_roc_auc": 0.862,
+      "cv_roc_auc_std": 0.0039,
+      "cv_pr_auc": 0.5876
+    },
+    {
+      "model": "lightgbm",
+      "cv_roc_auc": 0.863,
+      "cv_roc_auc_std": 0.004,
+      "cv_pr_auc": 0.5847
+    },
+    {
+      "model": "logistic_regression",
+      "cv_roc_auc": 0.851,
+      "cv_roc_auc_std": 0.0064,
+      "cv_pr_auc": 0.5625
+    },
+    {
+      "model": "baseline_prior",
+      "cv_roc_auc": 0.5,
+      "cv_roc_auc_std": 0.0,
+      "cv_pr_auc": 0.1408
+    }
+  ]
+}

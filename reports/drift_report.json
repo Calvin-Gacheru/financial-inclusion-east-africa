@@ -1,0 +1,87 @@
+{
+  "n_reference": 5000,
+  "n_current": 1500,
+  "features_drifting": [
+    "country",
+    "score",
+    "job_type"
+  ],
+  "features_to_watch": [],
+  "overall_status": "drift",
+  "mean_score_reference": 0.1391,
+  "mean_score_current": 0.2469,
+  "features": [
+    {
+      "feature": "country",
+      "type": "categorical",
+      "psi": 6.9051,
+      "ref_mean": 0.3692,
+      "cur_mean": 0.0,
+      "status": "drift"
+    },
+    {
+      "feature": "score",
+      "type": "numeric",
+      "psi": 0.4328,
+      "ref_mean": 0.1391,
+      "cur_mean": 0.2469,
+      "status": "drift"
+    },
+    {
+      "feature": "job_type",
+      "type": "categorical",
+      "psi": 0.3891,
+      "ref_mean": 0.2796,
+      "cur_mean": 0.158,
+      "status": "drift"
+    },
+    {
+      "feature": "education_level",
+      "type": "categorical",
+      "psi": 0.0952,
+      "ref_mean": 0.5392,
+      "cur_mean": 0.4353,
+      "status": "stable"
+    },
+    {
+      "feature": "household_size",
+      "type": "numeric",
+      "psi": 0.0761,
+      "ref_mean": 3.8272,
+      "cur_mean": 4.11,
+      "status": "stable"
+    },
+    {
+      "feature": "cellphone_access",
+      "type": "categorical",
+      "psi": 0.0168,
+      "ref_mean": 0.7356,
+      "cur_mean": 0.7907,
+      "status": "stable"
+    },
+    {
+      "feature": "location_type",
+      "type": "categorical",
+      "psi": 0.0062,
+      "ref_mean": 0.612,
+      "cur_mean": 0.5733,
+      "status": "stable"
+    },
+    {
+      "feature": "age_of_respondent",
+      "type": "numeric",
+      "psi": 0.0054,
+      "ref_mean": 38.4302,
+      "cur_mean": 39.2407,
+      "status": "stable"
+    },
+    {
+      "feature": "gender_of_respondent",
+      "type": "categorical",
+      "psi": 0.0002,
+      "ref_mean": 0.5984,
+      "cur_mean": 0.5907,
+      "status": "stable"
+    }
+  ]
+}

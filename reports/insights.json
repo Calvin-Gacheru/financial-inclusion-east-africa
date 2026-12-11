@@ -1,0 +1,439 @@
+{
+  "overall_banked_rate": 0.1408,
+  "group_rates": {
+    "country": [
+      {
+        "country": "Uganda",
+        "rate": 0.0861,
+        "lo": 0.0749,
+        "hi": 0.0989,
+        "n": 2101
+      },
+      {
+        "country": "Tanzania",
+        "rate": 0.0917,
+        "lo": 0.085,
+        "hi": 0.0989,
+        "n": 6620
+      },
+      {
+        "country": "Rwanda",
+        "rate": 0.1148,
+        "lo": 0.1083,
+        "hi": 0.1217,
+        "n": 8735
+      },
+      {
+        "country": "Kenya",
+        "rate": 0.2507,
+        "lo": 0.2399,
+        "hi": 0.2617,
+        "n": 6068
+      }
+    ],
+    "location_type": [
+      {
+        "location_type": "Rural",
+        "rate": 0.1165,
+        "lo": 0.1114,
+        "hi": 0.1219,
+        "n": 14343
+      },
+      {
+        "location_type": "Urban",
+        "rate": 0.1787,
+        "lo": 0.171,
+        "hi": 0.1867,
+        "n": 9181
+      }
+    ],
+    "gender_of_respondent": [
+      {
+        "gender_of_respondent": "Female",
+        "rate": 0.1068,
+        "lo": 0.1018,
+        "hi": 0.112,
+        "n": 13877
+      },
+      {
+        "gender_of_respondent": "Male",
+        "rate": 0.1897,
+        "lo": 0.182,
+        "hi": 0.1976,
+        "n": 9647
+      }
+    ],
+    "cellphone_access": [
+      {
+        "cellphone_access": "No",
+        "rate": 0.0171,
+        "lo": 0.0142,
+        "hi": 0.0207,
+        "n": 6070
+      },
+      {
+        "cellphone_access": "Yes",
+        "rate": 0.1838,
+        "lo": 0.1781,
+        "hi": 0.1896,
+        "n": 17454
+      }
+    ],
+    "education_level": [
+      {
+        "education_level": "No formal education",
+        "rate": 0.039,
+        "lo": 0.0337,
+        "hi": 0.045,
+        "n": 4515
+      },
+      {
+        "education_level": "Primary education",
+        "rate": 0.0855,
+        "lo": 0.0807,
+        "hi": 0.0904,
+        "n": 12791
+      },
+      {
+        "education_level": "Secondary education",
+        "rate": 0.2328,
+        "lo": 0.2203,
+        "hi": 0.2458,
+        "n": 4223
+      },
+      {
+        "education_level": "Other/Dont know/RTA",
+        "rate": 0.3143,
+        "lo": 0.1855,
+        "hi": 0.4798,
+        "n": 35
+      },
+      {
+        "education_level": "Tertiary education",
+        "rate": 0.5108,
+        "lo": 0.482,
+        "hi": 0.5395,
+        "n": 1157
+      },
+      {
+        "education_level": "Vocational/Specialised training",
+        "rate": 0.5704,
+        "lo": 0.5359,
+        "hi": 0.6042,
+        "n": 803
+      }
+    ],
+    "job_type": [
+      {
+        "job_type": "No Income",
+        "rate": 0.0207,
+        "lo": 0.0122,
+        "hi": 0.0351,
+        "n": 627
+      },
+      {
+        "job_type": "Informally employed",
+        "rate": 0.0795,
+        "lo": 0.0727,
+        "hi": 0.0869,
+        "n": 5597
+      },
+      {
+        "job_type": "Remittance Dependent",
+        "rate": 0.095,
+        "lo": 0.0842,
+        "hi": 0.107,
+        "n": 2527
+      },
+      {
+        "job_type": "Dont Know/Refuse to answer",
+        "rate": 0.1111,
+        "lo": 0.0673,
+        "hi": 0.1779,
+        "n": 126
+      },
+      {
+        "job_type": "Farming and Fishing",
+        "rate": 0.1167,
+        "lo": 0.1084,
+        "hi": 0.1255,
+        "n": 5441
+      },
+      {
+        "job_type": "Self employed",
+        "rate": 0.1317,
+        "lo": 0.1237,
+        "hi": 0.1402,
+        "n": 6437
+      },
+      {
+        "job_type": "Other Income",
+        "rate": 0.1815,
+        "lo": 0.1596,
+        "hi": 0.2056,
+        "n": 1080
+      },
+      {
+        "job_type": "Government Dependent",
+        "rate": 0.2024,
+        "lo": 0.1571,
+        "hi": 0.2569,
+        "n": 247
+      },
+      {
+        "job_type": "Formally employed Private",
+        "rate": 0.5412,
+        "lo": 0.5111,
+        "hi": 0.5711,
+        "n": 1055
+      },
+      {
+        "job_type": "Formally employed Government",
+        "rate": 0.7752,
+        "lo": 0.731,
+        "hi": 0.814,
+        "n": 387
+      }
+    ],
+    "age_band": [
+      {
+        "age_band": "16-24",
+        "rate": 0.0747,
+        "lo": 0.0676,
+        "hi": 0.0824,
+        "n": 4809
+      },
+      {
+        "age_band": "65+",
+        "rate": 0.1093,
+        "lo": 0.0971,
+        "hi": 0.1229,
+        "n": 2259
+      },
+      {
+        "age_band": "55-64",
+        "rate": 0.1372,
+        "lo": 0.123,
+        "hi": 0.1527,
+        "n": 2056
+      },
+      {
+        "age_band": "45-54",
+        "rate": 0.1558,
+        "lo": 0.1436,
+        "hi": 0.1689,
+        "n": 3138
+      },
+      {
+        "age_band": "25-34",
+        "rate": 0.1663,
+        "lo": 0.1575,
+        "hi": 0.1756,
+        "n": 6529
+      },
+      {
+        "age_band": "35-44",
+        "rate": 0.1794,
+        "lo": 0.1687,
+        "hi": 0.1906,
+        "n": 4733
+      }
+    ]
+  },
+  "adjusted_odds_ratios": [
+    {
+      "term": "Country: Tanzania",
+      "odds_ratio": 0.3778,
+      "lo": 0.3205,
+      "hi": 0.4453,
+      "p_value": 0.0
+    },
+    {
+      "term": "Country: Uganda",
+      "odds_ratio": 0.3779,
+      "lo": 0.3104,
+      "hi": 0.4601,
+      "p_value": 0.0
+    },
+    {
+      "term": "Female (vs male)",
+      "odds_ratio": 0.6287,
+      "lo": 0.5752,
+      "hi": 0.6871,
+      "p_value": 0.0
+    },
+    {
+      "term": "Rural (vs urban)",
+      "odds_ratio": 0.7549,
+      "lo": 0.6806,
+      "hi": 0.8373,
+      "p_value": 0.0
+    },
+    {
+      "term": "Job: No Income",
+      "odds_ratio": 0.8718,
+      "lo": 0.4786,
+      "hi": 1.5879,
+      "p_value": 0.6538
+    },
+    {
+      "term": "Age\u00b2 (curvature)",
+      "odds_ratio": 0.924,
+      "lo": 0.9073,
+      "hi": 0.941,
+      "p_value": 0.0
+    },
+    {
+      "term": "Household size (per person)",
+      "odds_ratio": 0.9677,
+      "lo": 0.9462,
+      "hi": 0.9897,
+      "p_value": 0.0042
+    },
+    {
+      "term": "Job: Remittance Dependent",
+      "odds_ratio": 1.2097,
+      "lo": 1.001,
+      "hi": 1.4618,
+      "p_value": 0.0487
+    },
+    {
+      "term": "Job: Farming and Fishing",
+      "odds_ratio": 1.3119,
+      "lo": 1.138,
+      "hi": 1.5124,
+      "p_value": 0.0002
+    },
+    {
+      "term": "Country: Kenya",
+      "odds_ratio": 1.436,
+      "lo": 1.282,
+      "hi": 1.6085,
+      "p_value": 0.0
+    },
+    {
+      "term": "Education: Primary education",
+      "odds_ratio": 2.0076,
+      "lo": 1.7013,
+      "hi": 2.3689,
+      "p_value": 0.0
+    },
+    {
+      "term": "Job: Dont Know/Refuse to answer",
+      "odds_ratio": 2.1226,
+      "lo": 1.2216,
+      "hi": 3.6881,
+      "p_value": 0.0076
+    },
+    {
+      "term": "Job: Self employed",
+      "odds_ratio": 2.3016,
+      "lo": 1.9852,
+      "hi": 2.6684,
+      "p_value": 0.0
+    },
+    {
+      "term": "Age (per +10 years)",
+      "odds_ratio": 2.5629,
+      "lo": 2.1812,
+      "hi": 3.0114,
+      "p_value": 0.0
+    },
+    {
+      "term": "Job: Other Income",
+      "odds_ratio": 3.2422,
+      "lo": 2.6103,
+      "hi": 4.027,
+      "p_value": 0.0
+    },
+    {
+      "term": "Education: Secondary education",
+      "odds_ratio": 5.0607,
+      "lo": 4.2242,
+      "hi": 6.063,
+      "p_value": 0.0
+    },
+    {
+      "term": "Has cellphone access",
+      "odds_ratio": 5.9087,
+      "lo": 4.837,
+      "hi": 7.2178,
+      "p_value": 0.0
+    },
+    {
+      "term": "Job: Government Dependent",
+      "odds_ratio": 6.1183,
+      "lo": 4.0744,
+      "hi": 9.1875,
+      "p_value": 0.0
+    },
+    {
+      "term": "Job: Formally employed Private",
+      "odds_ratio": 6.9091,
+      "lo": 5.7368,
+      "hi": 8.321,
+      "p_value": 0.0
+    },
+    {
+      "term": "Job: Formally employed Government",
+      "odds_ratio": 8.4488,
+      "lo": 6.3054,
+      "hi": 11.3209,
+      "p_value": 0.0
+    },
+    {
+      "term": "Education: Vocational/Specialised training",
+      "odds_ratio": 14.4536,
+      "lo": 11.4438,
+      "hi": 18.255,
+      "p_value": 0.0
+    },
+    {
+      "term": "Education: Tertiary education",
+      "odds_ratio": 20.2912,
+      "lo": 16.29,
+      "hi": 25.2752,
+      "p_value": 0.0
+    }
+  ],
+  "logit_pseudo_r2": 0.2846,
+  "gaps": {
+    "gender_gap_raw_pts": 8.29,
+    "gender_gap_adjusted_pts": 4.01,
+    "rural_gap_raw_pts": 6.22,
+    "rural_gap_adjusted_pts": 2.43,
+    "phone_effect_adjusted_pts": 15.34
+  },
+  "near_banked": {
+    "Kenya": {
+      "unbanked_in_test": 909,
+      "near_banked_share": 0.22
+    },
+    "Rwanda": {
+      "unbanked_in_test": 1547,
+      "near_banked_share": 0.059
+    },
+    "Tanzania": {
+      "unbanked_in_test": 1203,
+      "near_banked_share": 0.053
+    },
+    "Uganda": {
+      "unbanked_in_test": 384,
+      "near_banked_share": 0.044
+    },
+    "profile_of_near_banked": {
+      "share_urban": 0.59,
+      "share_with_phone": 1.0,
+      "top_jobs": {
+        "Self employed": 0.359,
+        "Formally employed Private": 0.177,
+        "Farming and Fishing": 0.166
+      },
+      "top_education": {
+        "Secondary education": 0.458,
+        "Primary education": 0.241,
+        "Tertiary education": 0.142
+      }
+    }
+  }
+}

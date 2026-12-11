@@ -1,0 +1,35 @@
+# Reproducible pipeline: `dvc repro` reruns only stages whose inputs changed;
+# `dvc metrics show` / `dvc metrics diff` compare runs across commits.
+stages:
+  data:
+    cmd: python -m finclusion.data
+    deps:
+    - src/finclusion/data.py
+    - src/finclusion/validate.py
+    outs:
+    - data/raw/financial_inclusion.csv
+  train:
+    cmd: python -m finclusion.train
+    deps:
+    - src/finclusion/train.py
+    - data/raw/financial_inclusion.csv
+    outs:
+    - models/inclusion_model.joblib
+    - models/test_predictions.csv
+    - models/reference_features.csv
+    metrics:
+    - reports/metrics.json:
+        cache: false
+  insights:
+    cmd: python -m finclusion.insights
+    deps:
+    - src/finclusion/insights.py
+    - models/test_predictions.csv
+    outs:
+    - reports/inclusion_gaps.png:
+        cache: false
+    - reports/odds_ratios.png:
+        cache: false
+    metrics:
+    - reports/insights.json:
+        cache: false
